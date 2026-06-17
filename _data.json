@@ -1,0 +1,107 @@
+{
+ "keyword": "dappradar",
+ "h1": "DappRadar",
+ "brand": "DappRadar",
+ "niche": "tool",
+ "verb": "Explore",
+ "title": "DappRadar - Open App",
+ "meta_description": "dappradar routes you to the official app for Web3 dapp rankings, chain filters, token pages, NFT context, reports, and research.",
+ "palette": {
+  "mode": "dark",
+  "bg": "#071A33",
+  "accent": "#006CFF",
+  "ink": "#FFFFFF"
+ },
+ "hero_h2": "Explore dapps, chains, tokens, and NFT markets in one Web3 dashboard",
+ "hero_lead": "DappRadar brings dapp rankings, chain filters, token views, NFT context, reports, and developer data into one official Web3 discovery app.",
+ "badge": "Web3 Tool",
+ "widget": {
+  "from": "Dapps",
+  "from_net": "All chains",
+  "to": "Rankings",
+  "to_net": "Web3",
+  "action": "Open DappRadar App"
+ },
+ "trust": [
+  "Established 2018",
+  "Rankings and reports",
+  "API documentation"
+ ],
+ "what_is": "DappRadar is a Web3 dapp discovery and analytics platform for rankings, project pages, tokens, NFTs, reports, and portfolio tools, documented in the <a href='https://docs.dappradar.com/'>official docs</a>.",
+ "how": [
+  {
+   "t": "Open the app",
+   "d": "Use the official dappradar.com destination and start from rankings, categories, chains, tokens, NFTs, or reports."
+  },
+  {
+   "t": "Filter the market",
+   "d": "Choose a category, chain, or time window to compare dapps by activity, volume, users, and other displayed metrics."
+  },
+  {
+   "t": "Review project pages",
+   "d": "Open individual dapp pages for project context, tracked metrics, related links, and ecosystem signals before taking action."
+  },
+  {
+   "t": "Connect only when needed",
+   "d": "Browse public data first; connect a wallet or create an account only for portfolio, alerts, quests, or saved workflows."
+  }
+ ],
+ "points": [
+  {
+   "h": "Dapp discovery",
+   "p": "Rankings help users compare decentralized applications across categories such as DeFi, games, NFTs, exchanges, social, and marketplaces."
+  },
+  {
+   "h": "Research context",
+   "p": "Use reports, token pages, chain pages, and project pages to build a cleaner view before visiting any third-party dapp."
+  },
+  {
+   "h": "Developer access",
+   "p": "Teams can review the <a href='https://docs.dappradar.com/dappradar-api'>DappRadar API docs</a> for dapp, NFT, token, and market data use cases."
+  }
+ ],
+ "eeat": [
+  {
+   "text": "DappRadar Docs",
+   "url": "https://docs.dappradar.com/"
+  },
+  {
+   "text": "Rankings documentation",
+   "url": "https://docs.dappradar.com/rankings"
+  },
+  {
+   "text": "Ethereum apps overview",
+   "url": "https://ethereum.org/apps/"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is dappradar used for?",
+   "a": "dappradar is used to explore Web3 dapps, compare rankings, inspect chains and categories, follow NFT and token context, and access research or API resources.",
+   "open": true
+  },
+  {
+   "q": "Is dappradar the official app?",
+   "a": "The official destination is <a href='https://dappradar.com/rankings'>dappradar.com</a>; this landing page is only a route and research summary.",
+   "open": false
+  },
+  {
+   "q": "Do I need a wallet to use dappradar?",
+   "a": "No wallet is needed to browse public rankings and research; wallet connection is mainly for account, portfolio, alerts, quests, or personalized features.",
+   "open": false
+  },
+  {
+   "q": "Which chains does dappradar cover?",
+   "a": "dappradar is multi-chain and lets users filter dapps by chain, category, and ranking views inside the official app.",
+   "open": false
+  },
+  {
+   "q": "Can developers use dappradar data?",
+   "a": "Yes. DappRadar publishes API documentation for developers and researchers who need structured dapp, NFT, token, and market data workflows.",
+   "open": false
+  }
+ ],
+ "official_url": "https://dappradar.com/rankings",
+ "official_domain": "dappradar.com",
+ "footer_note": "This is not the official app; verify dappradar.com before connecting a wallet, and use this page for education only, not financial advice."
+}
